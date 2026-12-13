@@ -1,6 +1,26 @@
+
+# Dependencies
 node_modules/
-dist/
-.env
-.env.local
 server/node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
 server/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
